@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-TR642CZ2');</script>
+<!-- End Google Tag Manager -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Locação de Banheiros Químicos em Santa Luzia e BH | Grupo LM B2B</title>
+    <meta name="description" content="Especialistas em locação de banheiros químicos para indústrias, obras e grandes eventos em Santa Luzia, BH e região. Condições B2B, faturamento facilitado e 100% legalizada.">
+    <meta name="keywords" content="locação de banheiros químicos, aluguel de banheiro químico, banheiro químico para obras, banheiro químico para eventos, Santa Luzia, BH, indústrias, Grupo LM, desentupidora LM">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            blue: '#0F3A64',     /* Trust, Corporate, Water */
+                            green: '#2E8B57',    /* Environment, Clean */
+                            accent: '#F59E0B',   /* Attention, CTA */
+                            dark: '#111827',
+                            light: '#F3F4F6'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom Styles for extra polish */
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+        }
+        .hero-bg {
+            background-image: linear-gradient(rgba(15, 58, 100, 0.85), rgba(15, 58, 100, 0.7)), url('https://images.unsplash.com/photo-1541888086425-d81bb19240f5?q=80&w=2070&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+        }
+        .whatsapp-float {
+            animation: pulse-glow 2s infinite;
+        }
+        @keyframes pulse-glow {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.5); }
+            70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 bg-gray-50 antialiased selection:bg-brand-accent selection:text-white">
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TR642CZ2"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+    <!-- Topbar Info -->
+    <div class="bg-brand-blue text-white text-xs sm:text-sm py-2 px-4 hidden md:block">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex space-x-6">
+                <span class="flex items-center"><i class="fa-solid fa-location-dot mr-2 text-brand-accent"></i> Atendemos Indústrias em BH e Região</span>
+                <span class="flex items-center"><i class="fa-solid fa-clock mr-2 text-brand-accent"></i> Plantão 24h</span>
+            </div>
+            <div class="flex space-x-4 font-semibold">
+                <a href="tel:3136412558" class="hover:text-brand-accent transition">(31) 3641-2558</a>
+                <a href="https://wa.me/5531983418799" class="hover:text-brand-accent transition"><i class="fa-brands fa-whatsapp mr-1"></i> (31) 98341-8799</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="glass-nav sticky top-0 z-50 w-full border-b border-gray-200 shadow-sm transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo Area -->
+                <div class="flex-shrink-0 flex items-center cursor-pointer" onclick="window.scrollTo(0,0)">
+                    <div class="flex flex-col">
+                        <span class="text-2xl font-black text-brand-blue tracking-tight">GRUPO LM</span>
+                        <span class="text-[0.65rem] font-bold text-brand-green tracking-widest uppercase">Soluções Ambientais B2B</span>
+                    </div>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden lg:flex items-center space-x-8">
+                    <a href="#solucoes" class="text-sm font-semibold text-gray-700 hover:text-brand-blue transition">Modelos</a>
+                    <a href="#diferenciais" class="text-sm font-semibold text-gray-700 hover:text-brand-blue transition">Para Indústrias</a>
+                    <a href="#certificacoes" class="text-sm font-semibold text-gray-700 hover:text-brand-blue transition">Certificações</a>
+                    <a href="https://wa.me/5531983418799" target="_blank" class="bg-brand-accent hover:bg-amber-600 text-white px-6 py-2.5 rounded-md font-bold text-sm shadow-md transition transform hover:scale-105 flex items-center">
+                        <i class="fa-brands fa-whatsapp text-lg mr-2"></i> Orçamento B2B
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="lg:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-700 hover:text-brand-blue focus:outline-none p-2">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-gray-100 shadow-lg absolute w-full">
+            <div class="px-4 pt-2 pb-4 space-y-1">
+                <a href="#solucoes" class="block px-3 py-3 rounded-md text-base font-medium text-gray-800 hover:bg-gray-50">Modelos</a>
+                <a href="#diferenciais" class="block px-3 py-3 rounded-md text-base font-medium text-gray-800 hover:bg-gray-50">Para Indústrias</a>
+                <a href="#certificacoes" class="block px-3 py-3 rounded-md text-base font-medium text-gray-800 hover:bg-gray-50">Certificações</a>
+                <a href="https://wa.me/5531983418799" class="block mt-4 text-center bg-brand-accent text-white px-4 py-3 rounded-md font-bold">
+                    Falar com Especialista
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-bg relative pt-24 pb-32 lg:pt-32 lg:pb-40 overflow-hidden flex items-center">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <!-- Text Content -->
+                <div class="text-left">
+                    <div class="inline-block bg-brand-green/20 border border-brand-green text-brand-green px-4 py-1.5 rounded-full text-sm font-bold mb-6 backdrop-blur-sm shadow-sm text-white border-white/30 bg-black/20">
+                        <i class="fa-solid fa-building-circle-check mr-2 text-brand-accent"></i> Foco B2B: Atendimento Corporativo
+                    </div>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-tight mb-6 drop-shadow-lg">
+                        Locação de <span class="text-brand-accent">Banheiros Químicos</span> de Alta Performance
+                    </h1>
+                    <p class="text-lg sm:text-xl text-gray-200 mb-8 max-w-2xl font-light leading-relaxed drop-shadow-md">
+                        Soluções sanitárias completas para <strong>Indústrias, Obras e Grandes Eventos</strong> em Santa Luzia, BH e Região. Higienização rigorosa e conformidade total com NRs.
+                    </p>
+                    
+                    <div class="bg-white/10 backdrop-blur-md border border-white/20 p-5 rounded-lg mb-8 inline-block max-w-md w-full shadow-xl">
+                        <h3 class="text-white font-bold mb-2 flex items-center text-lg"><i class="fa-solid fa-tags text-brand-accent mr-2"></i> Condições Especiais para B2B</h3>
+                        <ul class="text-gray-100 text-sm space-y-2 font-medium">
+                            <li><i class="fa-solid fa-check text-brand-green mr-2"></i> Contratos para volumes (Acima de 3 unidades)</li>
+                            <li><i class="fa-solid fa-check text-brand-green mr-2"></i> Faturamento facilitado via Boleto</li>
+                            <li><i class="fa-solid fa-check text-brand-green mr-2"></i> Cronograma de limpeza certificado</li>
+                        </ul>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                        <a href="https://wa.me/5531983418799?text=Olá, gostaria de um orçamento B2B para locação de banheiros químicos." target="_blank" class="bg-brand-accent hover:bg-amber-600 text-white px-8 py-4 rounded-md font-bold text-lg text-center shadow-lg transition transform hover:-translate-y-1 flex items-center justify-center">
+                            Solicitar Cotação Agora <i class="fa-solid fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Shape Divider -->
+        <div class="absolute bottom-0 left-0 right-0">
+            <svg viewBox="0 0 1440 120" class="w-full h-[60px] lg:h-[120px] fill-current text-gray-50" preserveAspectRatio="none">
+                <path d="M0,64L80,69.3C160,75,320,85,480,80C640,75,800,53,960,42.7C1120,32,1280,32,1360,32L1440,32L1440,120L1360,120C1280,120,1120,120,960,120C800,120,640,120,480,120C320,120,160,120,80,120L0,120Z"></path>
+            </svg>
+        </div>
+    </header>
+
+    <!-- Trust Badges Bar -->
+    <section class="py-8 bg-gray-50 border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <p class="text-center text-sm font-semibold text-gray-500 uppercase tracking-wider mb-6">Empresa 100% Legalizada e em Conformidade com Auditorias</p>
+            <div class="flex flex-wrap justify-center gap-8 md:gap-16 opacity-70 grayscale hover:grayscale-0 transition duration-500">
+                <div class="flex flex-col items-center justify-center">
+                    <i class="fa-solid fa-leaf text-4xl text-gray-400 mb-2"></i>
+                    <span class="text-xs font-bold text-gray-500">IBAMA</span>
+                </div>
+                <div class="flex flex-col items-center justify-center">
+                    <i class="fa-solid fa-helmet-safety text-4xl text-gray-400 mb-2"></i>
+                    <span class="text-xs font-bold text-gray-500">CREA-MG</span>
+                </div>
+                <div class="flex flex-col items-center justify-center">
+                    <i class="fa-solid fa-truck-fast text-4xl text-gray-400 mb-2"></i>
+                    <span class="text-xs font-bold text-gray-500">MOPP</span>
+                </div>
+                <div class="flex flex-col items-center justify-center">
+                    <i class="fa-solid fa-clipboard-check text-4xl text-gray-400 mb-2"></i>
+                    <span class="text-xs font-bold text-gray-500">NRs 33, 35, 20</span>
+                </div>
+                <div class="flex flex-col items-center justify-center">
+                    <i class="fa-solid fa-file-signature text-4xl text-gray-400 mb-2"></i>
+                    <span class="text-xs font-bold text-gray-500">Alvarás Ativos</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- B2B Differentials -->
+    <section id="diferenciais" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-brand-blue font-bold tracking-wide uppercase text-sm mb-2">Parceria Industrial</h2>
+                <h3 class="text-3xl md:text-4xl font-extrabold text-gray-900 mb-4">Por que o Grupo LM é a escolha certa para sua empresa?</h3>
+                <p class="text-lg text-gray-600">Entendemos a dinâmica B2B. Oferecemos mais do que um produto, entregamos uma solução de saneamento que não paralisa sua operação.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-gray-50 rounded-xl p-8 border border-gray-100 shadow-sm hover:shadow-md transition-shadow group">
+                    <div class="w-14 h-14 bg-brand-blue/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-brand-blue transition-colors">
+                        <i class="fa-solid fa-file-invoice-dollar text-2xl text-brand-blue group-hover:text-white transition-colors"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-900 mb-3">Faturamento Facilitado</h4>
+                    <p class="text-gray-600 leading-relaxed text-sm">Prazos adequados ao fluxo de caixa da sua empresa. Faturamento via boleto exclusivo para CNPJ com aprovação rápida.</p>
+                </div>
+                
+                <!-- Card 2 -->
+                <div class="bg-gray-50 rounded-xl p-8 border border-gray-100 shadow-sm hover:shadow-md transition-shadow group">
+                    <div class="w-14 h-14 bg-brand-green/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-brand-green transition-colors">
+                        <i class="fa-solid fa-broom text-2xl text-brand-green group-hover:text-white transition-colors"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-900 mb-3">Higienização de SLA Alto</h4>
+                    <p class="text-gray-600 leading-relaxed text-sm">Cronograma rigoroso de limpeza (diária, semanal ou quinzenal) com uso de químicos desodorizantes de alta eficácia.</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-gray-50 rounded-xl p-8 border border-gray-100 shadow-sm hover:shadow-md transition-shadow group">
+                    <div class="w-14 h-14 bg-brand-accent/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-brand-accent transition-colors">
+                        <i class="fa-solid fa-truck-front text-2xl text-brand-accent group-hover:text-white transition-colors"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-900 mb-3">Frota Própria e Logística</h4>
+                    <p class="text-gray-600 leading-relaxed text-sm">Entrega, instalação e recolhimento rápidos. Caminhões limpa-fossa modernos para sucção segura e documentada.</p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bg-gray-50 rounded-xl p-8 border border-gray-100 shadow-sm hover:shadow-md transition-shadow group">
+                    <div class="w-14 h-14 bg-brand-blue/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-brand-blue transition-colors">
+                        <i class="fa-solid fa-shield-halved text-2xl text-brand-blue group-hover:text-white transition-colors"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-900 mb-3">Auditoria e Compliance</h4>
+                    <p class="text-gray-600 leading-relaxed text-sm">Fornecemos manifesto de transporte de resíduos e documentação completa da equipe para liberação em portarias de alto risco.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- B2B Lead Generation Form Section -->
+    <section id="orcamento" class="py-20 bg-gray-900 text-white relative">
+        <div class="absolute inset-0 opacity-10 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxnIGZpbGw9IiNmZmZmZmYiIGZpbGwtb3BhY2l0eT0iMSI+PHBhdGggZD0iTTM2IDM0djIwaDRWMzRoLTR6TTM2IDEwdjIwaDRWMTBoLTR6TTM2IDU0djZoNHYtNmg0di00aC00di02aC00djZoLTR2NGg0eiIvPjwvZz48L2c+PC9zdmc+')]"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                
+                <!-- Text Area for Form -->
+                <div>
+                    <h2 class="text-brand-accent font-bold tracking-wide uppercase text-sm mb-2">Orçamento Rápido</h2>
+                    <h3 class="text-3xl md:text-5xl font-extrabold mb-6 leading-tight">Solicite sua Cotação para <span class="text-brand-accent">Obras e Eventos</span></h3>
+                    <p class="text-lg text-gray-400 mb-8 leading-relaxed">
+                        Preencha o formulário para garantir as melhores condições da região de Santa Luzia e Belo Horizonte. Condições exclusivas para locações acima de 3 unidades.
+                    </p>
+                    
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-start">
+                            <div class="flex-shrink-0 w-8 h-8 rounded-full bg-brand-green/20 flex items-center justify-center border border-brand-green/50 mt-1">
+                                <i class="fa-solid fa-check text-brand-green text-sm"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-white font-bold">Atendimento Imediato</h4>
+                                <p class="text-sm text-gray-400">Resposta via WhatsApp em poucos minutos.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="flex-shrink-0 w-8 h-8 rounded-full bg-brand-blue/20 flex items-center justify-center border border-brand-blue/50 mt-1">
+                                <i class="fa-solid fa-file-invoice-dollar text-brand-blue text-sm"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-white font-bold">Faturamento B2B</h4>
+                                <p class="text-sm text-gray-400">Condições facilitadas no boleto para CNPJ.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Form Area -->
+                <div class="bg-white rounded-2xl p-8 shadow-2xl relative border border-gray-100">
+                    <div class="absolute -top-4 -right-4 bg-brand-accent text-white font-bold px-4 py-2 rounded-lg shadow-lg rotate-3">
+                        Garantia de Melhor Preço!
+                    </div>
+                    
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6 text-center">Formulário de Pedido</h3>
+                    
+                    <form id="whatsappForm" class="space-y-5">
+                        <!-- Nome -->
+                        <div>
+                            <label for="nome" class="block text-sm font-semibold text-gray-700 mb-1">Nome Completo / Responsável *</label>
+                            <input type="text" id="nome" name="nome" required placeholder="Ex: João Silva" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand-blue focus:border-brand-blue outline-none transition text-gray-800 bg-gray-50">
+                        </div>
+                        
+                        <!-- Telefone -->
+                        <div>
+                            <label for="telefone" class="block text-sm font-semibold text-gray-700 mb-1">WhatsApp *</label>
+                            <input type="tel" id="telefone" name="telefone" required placeholder="(31) 90000-0000" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand-blue focus:border-brand-blue outline-none transition text-gray-800 bg-gray-50">
+                        </div>
+
+                        <!-- Nome da Empresa -->
+                        <div>
+                            <label for="empresa" class="block text-sm font-semibold text-gray-700 mb-1">Nome da Empresa (Opcional, mas recomendado)</label>
+                            <input type="text" id="empresa" name="empresa" placeholder="Ex: Construtora Alpha S.A." class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand-blue focus:border-brand-blue outline-none transition text-gray-800 bg-gray-50">
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                            <!-- Quantidade -->
+                            <div>
+                                <label for="quantidade" class="block text-sm font-semibold text-gray-700 mb-1">Qtd. de Banheiros *</label>
+                                <select id="quantidade" name="quantidade" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand-blue focus:border-brand-blue outline-none transition text-gray-800 bg-gray-50 appearance-none">
+                                    <option value="" disabled selected>Selecione...</option>
+                                    <option value="1 a 2 unidades">1 a 2 unidades</option>
+                                    <option value="3 a 5 unidades">3 a 5 unidades (Preço B2B)</option>
+                                    <option value="6 a 10 unidades">6 a 10 unidades (Preço B2B)</option>
+                                    <option value="Mais de 10 unidades">Mais de 10 unidades (Preço B2B Especial)</option>
+                                </select>
+                            </div>
+
+                            <!-- Data do Evento/Obra -->
+                            <div>
+                                <label for="data" class="block text-sm font-semibold text-gray-700 mb-1">Data de Início *</label>
+                                <input type="date" id="data" name="data" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand-blue focus:border-brand-blue outline-none transition text-gray-800 bg-gray-50">
+                            </div>
+                        </div>
+
+                        <!-- Botão Enviar -->
+                        <div class="pt-2">
+                            <button type="submit" class="w-full bg-[#25D366] hover:bg-[#1EBE55] text-white font-bold py-4 px-6 rounded-lg shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1 flex justify-center items-center text-lg">
+                                <i class="fa-brands fa-whatsapp text-2xl mr-2"></i> Enviar Pedido via WhatsApp
+                            </button>
+                            <p class="text-xs text-center text-gray-500 mt-3"><i class="fa-solid fa-lock mr-1"></i> Seus dados estão seguros e não serão compartilhados.</p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certificacoes" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <div class="lg:w-1/2">
+                    <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?q=80&w=2070&auto=format&fit=crop" alt="Equipe Técnica" class="rounded-2xl shadow-2xl object-cover h-[400px] w-full">
+                </div>
+                <div class="lg:w-1/2">
+                    <h2 class="text-brand-blue font-bold tracking-wide uppercase text-sm mb-2">Segurança em Primeiro Lugar</h2>
+                    <h3 class="text-3xl md:text-4xl font-extrabold text-gray-900 mb-6">Equipe Capacitada e Licenciamento Ambiental Rigoroso</h3>
+                    <p class="text-lg text-gray-600 mb-8">Sabemos que a documentação técnica é fundamental para a liberação de serviços em plantas industriais e grandes obras. O <strong>Grupo LM</strong> entrega a solução completa sem dor de cabeça para o seu departamento de SSMA.</p>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div>
+                            <h4 class="font-bold text-gray-900 mb-3 border-b pb-2">Alvarás e Licenças</h4>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li class="flex items-start"><i class="fa-solid fa-check text-brand-green mt-1 mr-2"></i> Licença Ambiental de Transporte de Resíduos</li>
+                                <li class="flex items-start"><i class="fa-solid fa-check text-brand-green mt-1 mr-2"></i> Cadastro Técnico Federal-IBAMA</li>
+                                <li class="flex items-start"><i class="fa-solid fa-check text-brand-green mt-1 mr-2"></i> Alvará de Vigilância Sanitária</li>
+                                <li class="flex items-start"><i class="fa-solid fa-check text-brand-green mt-1 mr-2"></i> Registro CREA e CRQ</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900 mb-3 border-b pb-2">Treinamentos (NRs)</h4>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li class="flex items-center"><i class="fa-solid fa-graduation-cap text-brand-blue mr-2"></i> NR 22 (Mineração)</li>
+                                <li class="flex items-center"><i class="fa-solid fa-graduation-cap text-brand-blue mr-2"></i> NR 33 (Espaço Confinado)</li>
+                                <li class="flex items-center"><i class="fa-solid fa-graduation-cap text-brand-blue mr-2"></i> NR 35 (Trabalho em Altura)</li>
+                                <li class="flex items-center"><i class="fa-solid fa-graduation-cap text-brand-blue mr-2"></i> Curso MOPP Cargas Perigosas</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8 p-4 bg-blue-50 border-l-4 border-brand-blue rounded-r-md">
+                        <p class="text-sm text-brand-blue font-semibold">Toda a documentação (ASO, PGR, PCMSO) está disponível sob demanda para auditoria e integração industrial antes do início dos serviços.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="bg-brand-blue relative py-16 overflow-hidden">
+        <div class="absolute top-0 right-0 -mt-20 -mr-20 w-80 h-80 bg-brand-accent rounded-full opacity-20 blur-3xl"></div>
+        <div class="absolute bottom-0 left-0 -mb-20 -ml-20 w-80 h-80 bg-brand-green rounded-full opacity-20 blur-3xl"></div>
+        
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <h2 class="text-3xl md:text-5xl font-extrabold text-white mb-6">Precisa de Orçamento Imediato para sua Obra ou Evento?</h2>
+            <p class="text-xl text-blue-100 mb-10 font-light">Nossa central de atendimento em Santa Luzia funciona 24 horas por dia. Resposta rápida para orçamentos corporativos.</p>
+            
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                <a href="https://wa.me/5531983418799" target="_blank" class="w-full sm:w-auto bg-brand-accent hover:bg-amber-600 text-white px-8 py-4 rounded-md font-bold text-lg shadow-xl transition transform hover:scale-105 flex items-center justify-center">
+                    <i class="fa-brands fa-whatsapp text-2xl mr-3"></i> (31) 98341-8799
+                </a>
+                <span class="text-white/60 font-medium">ou ligue para</span>
+                <a href="tel:3136412558" class="w-full sm:w-auto bg-white/10 hover:bg-white/20 border border-white/30 text-white px-8 py-4 rounded-md font-bold text-lg transition flex items-center justify-center backdrop-blur-sm">
+                    <i class="fa-solid fa-phone text-xl mr-3"></i> (31) 3641-2558
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-dark pt-16 pb-8 border-t border-gray-800 text-gray-300 text-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                
+                <!-- Company Info -->
+                <div class="col-span-1 lg:col-span-1">
+                    <div class="flex flex-col mb-6">
+                        <span class="text-2xl font-black text-white tracking-tight">GRUPO LM</span>
+                        <span class="text-[0.65rem] font-bold text-brand-green tracking-widest uppercase">Desentupidora & Locações</span>
+                    </div>
+                    <p class="text-gray-400 mb-6 leading-relaxed">Engenharia Ambiental & Saneamento Técnico Profissional. A principal referência em atendimento B2B de Minas Gerais.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition bg-gray-800 p-2 rounded-full w-10 h-10 flex items-center justify-center"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition bg-gray-800 p-2 rounded-full w-10 h-10 flex items-center justify-center"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition bg-gray-800 p-2 rounded-full w-10 h-10 flex items-center justify-center"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h4 class="text-white font-bold mb-6 uppercase tracking-wider text-sm border-b border-gray-700 pb-2">Atendimento Especializado</h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-phone text-brand-accent mt-1 mr-3 w-4 text-center"></i>
+                            <div>
+                                <p class="text-white font-semibold">Central 24h</p>
+                                <a href="tel:3136412558" class="hover:text-brand-accent transition">(31) 3641-2558</a>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa-brands fa-whatsapp text-brand-green mt-1 mr-3 w-4 text-center text-lg"></i>
+                            <div>
+                                <p class="text-white font-semibold">Plantão Orçamentos</p>
+                                <a href="https://wa.me/5531983418799" class="hover:text-brand-accent transition">(31) 98341-8799</a>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-envelope text-gray-500 mt-1 mr-3 w-4 text-center"></i>
+                            <div>
+                                <p class="text-white font-semibold">E-mail Comercial</p>
+                                <a href="mailto:comercial@desentupidoralm.com.br" class="hover:text-brand-accent transition break-all">comercial@desentupidoralm.com.br</a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Locations & Maps -->
+                <div class="col-span-1 md:col-span-2 lg:col-span-2">
+                    <h4 class="text-white font-bold mb-6 uppercase tracking-wider text-sm border-b border-gray-700 pb-2">Base Operacional Estratégica</h4>
+                    <div class="flex flex-col md:flex-row gap-6">
+                        <div class="md:w-1/2">
+                            <p class="flex items-start mb-4">
+                                <i class="fa-solid fa-map-location-dot text-brand-accent mt-1 mr-3 w-4"></i>
+                                <span>Rua Armando Pinto Monteiro, 317<br>Frimisa - Santa Luzia - MG<br>CEP: 33045-165</span>
+                            </p>
+                            <div class="mb-4">
+                                <span class="block text-white font-semibold mb-1">Áreas de Cobertura:</span>
+                                <span class="bg-gray-800 px-2 py-1 rounded text-xs mr-1 mb-2 inline-block">Santa Luzia (Matriz)</span>
+                                <span class="bg-gray-800 px-2 py-1 rounded text-xs mr-1 mb-2 inline-block">Belo Horizonte</span>
+                                <span class="bg-gray-800 px-2 py-1 rounded text-xs mr-1 mb-2 inline-block">Contagem</span>
+                                <span class="bg-gray-800 px-2 py-1 rounded text-xs inline-block">Betim e Região</span>
+                            </div>
+                        </div>
+                        <div class="md:w-1/2 h-48 rounded-lg overflow-hidden border border-gray-700 bg-gray-800">
+                             <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1m3!1d3753.513470717277!2d-43.8687796!3d-19.7758368!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xa683bd5fcb99f7%3A0x12ef706511dfaf55!2sLM%20Desentupidora%20e%20Dedetizadora!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-gray-500">
+                <p>&copy; 2024 GRUPO LM - CNPJ: Consulte-nos para emissão de nota. Todos os direitos reservados.</p>
+                <p class="mt-2 md:mt-0">Foco exclusivo em soluções de saneamento corporativo.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/5531983418799" target="_blank" class="whatsapp-float fixed bottom-6 right-6 bg-[#25D366] hover:bg-[#1EBE55] text-white p-4 rounded-full shadow-2xl z-50 transition transform hover:-translate-y-1 flex items-center justify-center w-16 h-16">
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script>
+        // Form to WhatsApp Logic
+        document.getElementById('whatsappForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form values
+            const nome = document.getElementById('nome').value;
+            const telefone = document.getElementById('telefone').value;
+            const empresa = document.getElementById('empresa').value || 'Não informada';
+            const quantidade = document.getElementById('quantidade').value;
+            const dataInput = document.getElementById('data').value;
+            
+            // Format Date to DD/MM/YYYY
+            let dataFormatada = 'Não informada';
+            if(dataInput) {
+                const dateObj = new Date(dataInput + 'T00:00:00'); // Prevent timezone issues
+                dataFormatada = dateObj.toLocaleDateString('pt-BR');
+            }
+
+            // Construct WhatsApp Message
+            const textoMensagem = `Olá, vim pelo site e gostaria de um orçamento para locação de Banheiros Químicos!%0A%0A*Meus Dados:*%0A- *Nome:* ${nome}%0A- *Empresa:* ${empresa}%0A- *WhatsApp:* ${telefone}%0A%0A*Detalhes do Pedido:*%0A- *Quantidade:* ${quantidade}%0A- *Data de Início:* ${dataFormatada}%0A%0AAguardo retorno para negociação das condições.`;
+            
+            // WhatsApp Number of LM Desentupidora
+            const numeroWhatsApp = '5531983418799';
+            
+            // Create URL and redirect
+            const url = `https://wa.me/${numeroWhatsApp}?text=${textoMensagem}`;
+            window.open(url, '_blank');
+        });
+
+        // Mobile Menu Toggle
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            var menu = document.getElementById('mobile-menu');
+            var icon = this.querySelector('i');
+            
+            if (menu.classList.contains('hidden')) {
+                menu.classList.remove('hidden');
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-xmark');
+            } else {
+                menu.classList.add('hidden');
+                icon.classList.remove('fa-xmark');
+                icon.classList.add('fa-bars');
+            }
+        });
+
+        // Close mobile menu on link click
+        const mobileLinks = document.querySelectorAll('#mobile-menu a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('mobile-menu').classList.add('hidden');
+                const icon = document.getElementById('mobile-menu-btn').querySelector('i');
+                icon.classList.remove('fa-xmark');
+                icon.classList.add('fa-bars');
+            });
+        });
+
+        // Navbar Scroll Effect
+        window.addEventListener('scroll', function() {
+            var nav = document.querySelector('nav');
+            if (window.scrollY > 10) {
+                nav.classList.add('shadow-md');
+                nav.classList.remove('border-b');
+            } else {
+                nav.classList.remove('shadow-md');
+                nav.classList.add('border-b');
+            }
+        });
+    </script>
+</body>
+</html>
