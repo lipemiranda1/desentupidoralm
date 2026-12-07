@@ -58,6 +58,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         ::-webkit-scrollbar-thumb { background: #1e2b58; border-radius: 4px; }
         ::-webkit-scrollbar-thumb:hover { background: #c8102e; }
     </style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-16826432513"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-16826432513');</script>
 </head>
 <body class="font-sans text-gray-800 bg-gray-50 antialiased selection:bg-brand-red selection:text-white">
 <!-- Google Tag Manager (noscript) -->
@@ -336,7 +338,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             </div>
         </div>
         <div class="mt-10 text-center text-xs text-gray-500 border-t border-gray-800 pt-6">
-            <p>&copy; 2024 Grupo LM Dedetizadora e Soluções Ambientais. Todos os direitos reservados.</p>
+            <p>&copy; 2024 Grupo LM Dedetizadora e Soluções Ambientais · CNPJ 16.582.268/0001-19 · Todos os direitos reservados.</p>
         </div>
     </footer>
 
@@ -381,11 +383,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             const phone = "5531983418799"; 
             
             // Gerar URL do zap
-            const url = `https://wa.me/${phone}?text=${message}`;
+            if (window.lmConversao) lmConversao('hidrojateamento');
+            const url = `https://wa.me/${phone}?text=${message}${encodeURIComponent(window.lmOrigemTexto ? lmOrigemTexto() : '')}`;
             
             // Abre nova aba
             window.open(url, '_blank');
         }
     </script>
+<script src="lm.js"></script>
 </body>
 </html>
