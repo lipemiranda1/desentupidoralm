@@ -46,8 +46,7 @@
       var url = new URL(a.href);
       var texto = url.searchParams.get('text') || 'Olá! Vim pelo site e gostaria de um orçamento.';
       if (texto.indexOf('[Origem:') === -1) {
-        url.searchParams.set('text', texto + window.lmOrigemTexto());
-        a.href = url.toString();
+        a.href = url.origin + url.pathname + '?text=' + encodeURIComponent(texto + window.lmOrigemTexto());
       }
     } catch (err) {}
     window.lmConversao(a.getAttribute('data-servico') || 'link');
